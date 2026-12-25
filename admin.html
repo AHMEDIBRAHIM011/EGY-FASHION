@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | EGY FASHION</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2>EGY FASHION</h2>
+
+        <nav>
+            <a href="#" class="active">لوحة التحكم</a>
+            <a href="#">الطلبات</a>
+            <a href="#">المنتجات</a>
+            <a href="#">المخزون</a>
+            <a href="#">الخصومات</a>
+        </nav>
+
+        <a href="index.html" class="store-link">العودة للمتجر</a>
+
+    </aside>
+
+    <main class="dashboard">
+
+        <header class="topbar">
+            <h1>لوحة التحكم</h1>
+            <span>مرحباً بك في EGY FASHION 👋</span>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>إجمالي الطلبات</h3>
+                <p>0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>الطلبات الجديدة</h3>
+                <p>0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>المنتجات</h3>
+                <p>0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>إجمالي المبيعات</h3>
+                <p>0 EGP</p>
+            </div>
+
+        </section>
+
+        <section class="recent-orders">
+
+            <h2>أحدث الطلبات</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>رقم الطلب</th>
+                            <th>اسم العميل</th>
+                            <th>المنتج</th>
+                            <th>الهاتف</th>
+                            <th>الإجمالي</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="orders-table">
+
+                        <tr>
+                            <td colspan="6">لا توجد طلبات حالياً</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | EGY FASHION</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">EGY <span>FASHION</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+
+            <a href="index.html#products" class="nav-btn">Back to Shop</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="product-details">
+
+           <div class="product-gallery">
+
+             <div class="product-details-image">
+              <img id="product-image" src="" alt="Product">
+           </div>
+ 
+           <div class="product-thumbnails" id="product-thumbnails">
+           </div>
+
+          </div>
+
+            <div class="product-details-content">
+
+                <p class="subtitle">EGY FASHION COLLECTION</p>
+
+                <h1 id="product-name">Product Name</h1>
+
+                <h2 id="product-price">0 EGP</h2>
+
+                <p class="product-description">
+                    Discover your new favorite style with our modern
+                    men's collection. Designed for comfort and confidence.
+                </p>
+
+                <div class="form-group">
+                  <label for="size">اختر الحجم</label>
+                  <select id="size" required>
+                  <option value="">اختر الحجم</option>
+                  </select>
+                </div>
+
+                 <div class="form-group">
+                    <label>اختر اللون</label>
+                    <div class="color-options" id="color-options"></div>
+                    <input type="hidden" id="color" required>
+                 </div>
+
+                <div class="form-group">
+                    <label for="quantity">الكمية</label>
+
+                    <input type="number" id="quantity" value="1" min="1">
+                </div>
+
+                <hr>
+
+                <h2 class="order-title">معلومات العميل</h2>
+
+                <form id="order-form">
+
+                    <div class="form-group">
+                        <label for="customer-name">الاسم الكامل</label>
+                        <input type="text" id="customer-name" placeholder="أدخل اسمك الكامل" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" placeholder="01XXXXXXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="governorate">المحافظة</label>
+                        <input type="text" id="governorate" placeholder="اسم محافظتك" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">المدينة / المنطقة</label>
+                        <input type="text" id="city" placeholder="اسم مدينتك أو منطقتك" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">العنوان التفصيلي</label>
+                        <textarea id="address" placeholder="الشارع, المبنى, الشقة..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">معلومات إضافية</label>
+                        <textarea id="notes" placeholder="أي معلومات إضافية"></textarea>
+                    </div>
+
+                    <div class="order-summary">
+
+                      <h3>ملخص الطلب</h3>
+
+                     <div class="summary-row">
+                      <span>المنتج</span>
+                      <span id="summary-product">-</span>
+                    </div>
+
+                 <div class="summary-row">
+                  <span>المقاس</span>
+                  <span id="summary-size">-</span>
+              </div>
+
+    <div class="summary-row">
+        <span>اللون</span>
+        <span id="summary-color">-</span>
+    </div>
+
+    <div class="summary-row">
+        <span>الكمية</span>
+        <span id="summary-quantity">1</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-row">
+        <span>سعر المنتجات</span>
+        <span id="total-price">930 EGP</span>
+    </div>
+
+    <div class="summary-row">
+        <span>مصاريف الشحن</span>
+        <span id="shipping-fees">50 EGP</span>
+    </div>
+
+    <div class="summary-row final-total">
+        <strong>الإجمالي النهائي</strong>
+        <strong id="final-total">980 EGP</strong>
+    </div>
+
+          </div>
+                    <button type="submit" class="confirm-order-btn">
+                        تاكيد الطلب
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>EGY FASHION</h2>
+        <p>Modern Style. Everyday Confidence.</p>
+        <p class="copyright">© 2026 EGY FASHION. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/product.js"></script>
+
+</body>
+
+</html>
