@@ -216,7 +216,6 @@ productPrice.querySelector(".current-price").textContent =
 
     }
 
-
     // ==============================
     // Calculate Total Price
     // ==============================
@@ -233,23 +232,15 @@ if (!quantityInput.value || quantity < 1) {
     return;
 }
 
-        const shipping = 50;
-
-        quantityInput.value = quantity;
-
         const subtotal = product.price * quantity;
+const total = subtotal + shipping;
 
-        const total = subtotal + shipping;
+totalPrice.textContent = `${subtotal.toLocaleString()} EGP`;
+shippingFees.textContent = `${shipping} EGP`;
+finalTotal.textContent = `${total.toLocaleString()} EGP`;
 
-        totalPrice.textContent = `${subtotal.toLocaleString()} EGP`;
-
-        shippingFees.textContent = `${shipping} EGP`;
-
-        finalTotal.textContent = `${total.toLocaleString()} EGP`;
-
-        updateOrderSummary();
-
-    }
+updateOrderSummary();
+}
 
 
     // ==============================
