@@ -460,3 +460,23 @@ footer p {
     color: #15966b;
     font-size: 19px;
 }
+
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.current-price {
+    color: #c0392b;
+    font-size: 21px;
+    font-weight: bold;
+}
