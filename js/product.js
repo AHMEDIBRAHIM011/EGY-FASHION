@@ -221,12 +221,17 @@ productPrice.querySelector(".current-price").textContent =
     // Calculate Total Price
     // ==============================
 
-    function updateTotal() {
+    const quantity = Number(quantityInput.value);
 
-        const quantity = Math.max(
-            1,
-            Number(quantityInput.value) || 1
-        );
+const shipping = 50;
+
+if (!quantityInput.value || quantity < 1) {
+    totalPrice.textContent = "0 EGP";
+    shippingFees.textContent = `${shipping} EGP`;
+    finalTotal.textContent = `${shipping} EGP`;
+    updateOrderSummary();
+    return;
+}
 
         const shipping = 50;
 
