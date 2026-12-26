@@ -8,7 +8,7 @@ const products = [
         id: 1,
         name: "ترنج بوكس فيت وايد ليج",
         price: 930,
-        oldprice: 1300,
+        oldPrice: 1300,
         image: "images/products/product1-1.webp",
 
         images: [
