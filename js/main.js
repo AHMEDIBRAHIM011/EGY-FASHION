@@ -3,7 +3,7 @@ const products = [
         id: 1,
         name: "Box Fit Wide Leg Hoodie Set",
         price: 930,
-        oldprice 1300,
+        oldprice: 1300,
         image: "images/products/product1-1.webp",
         colors: [
             { name: "أسود", value: "#171717" },
@@ -92,9 +92,16 @@ productsContainer.innerHTML = products.map(product => `
             ` : ""}
 
             <div class="product-price">
-                <span>السعر</span>
-                <strong>${product.price} جنيه</strong>
-            </div>
+             ${product.oldPrice ? `
+              <span class="old-price">
+               ${product.oldPrice.toLocaleString()} جنيه
+            </span>
+            ` : ""}
+
+             <strong class="current-price">
+              ${product.price.toLocaleString()} جنيه
+             </strong>
+           </div>
 
             <a href="product.html?id=${product.id}" class="product-btn">
                 اطلب الآن
