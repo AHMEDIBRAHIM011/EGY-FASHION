@@ -97,14 +97,11 @@ if (product) {
     productImage.alt = product.name;
 
     productName.textContent = product.name;
-    productPrice.innerHTML = `
-    <span class="old-price">
-        ${product.oldPrice.toLocaleString()} EGP
-    </span>
-    <strong class="current-price">
-        ${product.price.toLocaleString()} EGP
-    </strong>
-`;
+    productPrice.querySelector(".old-price").textContent =
+    `${product.oldPrice.toLocaleString()} EGP`;
+
+productPrice.querySelector(".current-price").textContent =
+    `${product.price.toLocaleString()} EGP`;
     description.innerHTML = product.description;
 
     document.title = `${product.name} | EGY FASHION`;
