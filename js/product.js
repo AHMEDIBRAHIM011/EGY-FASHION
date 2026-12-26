@@ -217,41 +217,41 @@ productPrice.querySelector(".current-price").textContent =
     }
 
     // ==============================
-    // Calculate Total Price
-    // ==============================
+// Calculate Total Price
+// ==============================
+
+function updateTotal() {
 
     const quantity = Number(quantityInput.value);
+    const shipping = 50;
 
-const shipping = 50;
+    if (!quantityInput.value || quantity < 1) {
+        totalPrice.textContent = "0 EGP";
+        shippingFees.textContent = `${shipping} EGP`;
+        finalTotal.textContent = `${shipping} EGP`;
 
-if (!quantityInput.value || quantity < 1) {
-    totalPrice.textContent = "0 EGP";
+        updateOrderSummary();
+        return;
+    }
+
+    const subtotal = product.price * quantity;
+    const total = subtotal + shipping;
+
+    totalPrice.textContent = `${subtotal.toLocaleString()} EGP`;
     shippingFees.textContent = `${shipping} EGP`;
-    finalTotal.textContent = `${shipping} EGP`;
+    finalTotal.textContent = `${total.toLocaleString()} EGP`;
+
     updateOrderSummary();
-    return;
-}
-
-        const subtotal = product.price * quantity;
-const total = subtotal + shipping;
-
-totalPrice.textContent = `${subtotal.toLocaleString()} EGP`;
-shippingFees.textContent = `${shipping} EGP`;
-finalTotal.textContent = `${total.toLocaleString()} EGP`;
-
-updateOrderSummary();
 }
 
 
-    // ==============================
-    // Event Listeners
-    // ==============================
+// ==============================
+// Event Listeners
+// ==============================
 
-    sizeSelect.addEventListener("change", updateOrderSummary);
-
-    quantityInput.addEventListener("input", updateTotal);
-
-    quantityInput.addEventListener("change", updateTotal);
+sizeSelect.addEventListener("change", updateOrderSummary);
+quantityInput.addEventListener("input", updateTotal);
+quantityInput.addEventListener("change", updateTotal);
 
     // ==============================
 // Form Validation
