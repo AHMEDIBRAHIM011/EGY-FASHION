@@ -319,3 +319,22 @@
 .color-option.active {
     outline-color: #111;
 }
+#product-price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#product-price .old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+#product-price .current-price {
+    color: #c0392b;
+    font-size: 26px;
+    font-weight: bold;
+}
