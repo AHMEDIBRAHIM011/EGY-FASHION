@@ -3,7 +3,7 @@ const products = [
         id: 1,
         name: "Box Fit Wide Leg Hoodie Set",
         price: 930,
-        oldprice: 1300,
+        oldPrice: 1300,
         image: "images/products/product1-1.webp",
         colors: [
             { name: "أسود", value: "#171717" },
