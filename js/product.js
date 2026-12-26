@@ -8,7 +8,7 @@ const products = [
         id: 1,
         name: "ترنج بوكس فيت وايد ليج",
         price: 930,
-
+        oldprice: 1300,
         image: "images/products/product1-1.webp",
 
         images: [
@@ -97,8 +97,14 @@ if (product) {
     productImage.alt = product.name;
 
     productName.textContent = product.name;
-    productPrice.textContent = `${product.price.toLocaleString()} EGP`;
-
+    productPrice.innerHTML = `
+    <span class="old-price">
+        ${product.oldPrice.toLocaleString()} EGP
+    </span>
+    <strong class="current-price">
+        ${product.price.toLocaleString()} EGP
+    </strong>
+`;
     description.innerHTML = product.description;
 
     document.title = `${product.name} | EGY FASHION`;
